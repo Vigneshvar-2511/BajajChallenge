@@ -1,0 +1,5 @@
+com\example\webhook_solution\dto\WebhookResponse.class
+com\example\webhook_solution\ApiRunner.class
+com\example\webhook_solution\dto\SolutionRequest.class
+com\example\webhook_solution\dto\WebhookRequest.class
+com\example\webhook_solution\WebhookSolutionApplication.class
